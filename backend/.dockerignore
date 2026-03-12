@@ -1,0 +1,12 @@
+vendor/
+node_modules/
+.env
+.git
+storage/logs/*.log
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+
+# Keep docker-entrypoint.sh in context
+!docker-entrypoint.sh
+
